@@ -79,8 +79,8 @@ priya = {
 <table>
   <tr>
     <td width="36%" valign="top">
-      <b>Full Stack Developer</b><br />
-      <sub>Personal Projects · Ongoing</sub>
+      <b>Software Developer</b><br />
+      <sub>Aflix Infotech,Greater Delhi ·Sept-Ongoing</sub>
     </td>
     <td valign="top">
       Building end-to-end web applications with responsive interfaces, backend APIs, authentication, databases and modern development tools.
@@ -88,8 +88,8 @@ priya = {
   </tr>
   <tr>
     <td width="36%" valign="top">
-      <b>AI Application Development</b><br />
-      <sub>Project-Based Work</sub>
+      <b>Cyber Security + AI Intern</b><br />
+      <sub>(ADRDE)DRDO , Feb 2026-Jun2026 </sub>
     </td>
     <td valign="top">
       Exploring machine learning, risk prediction, conversational interfaces and data-driven workflows through practical applications.
@@ -97,8 +97,8 @@ priya = {
   </tr>
   <tr>
     <td width="36%" valign="top">
-      <b>Cloud & DevOps Learner</b><br />
-      <sub>Continuous Learning</sub>
+      <b> Frontend Web Developer</b><br />
+      <sub>Titan Flaws, Agra</sub>
     </td>
     <td valign="top">
       Developing knowledge of Linux, Git, cloud fundamentals, deployment pipelines and application infrastructure.
