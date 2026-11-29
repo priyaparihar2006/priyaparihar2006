@@ -1,4 +1,10 @@
 
+<p align="center">
+  <a href="https://github.com/priyaparihar2006">
+    <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Priya%20Parihar&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Full%20Stack%20Developer%20%7C%20AI%20and%20Cloud&descSize=24&descAlignY=64" width="100%" alt="Priya Parihar" />
+  </a>
+</p>
+
 
 
   <p align="center">
