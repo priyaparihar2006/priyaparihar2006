@@ -92,7 +92,7 @@ priya = {
       <sub>(ADRDE)DRDO , Feb 2026-Jun2026 </sub>
     </td>
     <td valign="top">
-      Exploring machine learning, risk prediction, conversational interfaces and data-driven workflows through practical applications.
+      Worked on IntelliGuard: AI-Powered Next Generation Firewall focusing on AI-based threat detection, network traffic analysis, and security monitoring using Python, Machine Learning, and Cybersecurity technologies.
     </td>
   </tr>
   <tr>
@@ -101,7 +101,7 @@ priya = {
       <sub>Titan Flaws, Agra</sub>
     </td>
     <td valign="top">
-      Developing knowledge of Linux, Git, cloud fundamentals, deployment pipelines and application infrastructure.
+      Developed responsive web interfaces using HTML, CSS, JavaScript & React.js, integrated APIs, optimized website performance by 30%, and collaborated with design/backend teams using Git/GitHub.
     </td>
   </tr>
 </table>
